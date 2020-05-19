@@ -1,0 +1,1 @@
+- The condition that there is a segment with sum `K` or `S - K` (where `S` is the sum of all elements) is equivalent to the condition that there is a segment with sum `K` in cyclic array.
