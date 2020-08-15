@@ -2,5 +2,7 @@
 #### Greatest Common Divisor (GCD) and Least Common Multiple (LCM)
   - [x] [C. Orac and LCM](https://github.com/IvanDyachenko/competitive-programming/blob/master/src/main/scala/com/codeforces/round641div2/C.scala)
 ## Kadane's algorithm
-  - [x] [Maximum Sum on Even Positions](https://github.com/IvanDyachenko/competitive-programming/blob/master/src/main/scala/com/codeforces/round90edu/D.scala)
+  - [x] [D. Maximum Sum on Even Positions](https://github.com/IvanDyachenko/competitive-programming/blob/master/src/main/scala/com/codeforces/round90edu/D.scala)
+## Prefix sum
+  - [x] [C. Good Subarrays](https://github.com/IvanDyachenko/competitive-programming/blob/master/src/main/scala/com/codeforces/round93edu/C.scala)
 
