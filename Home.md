@@ -8,4 +8,6 @@
   - [x] [D. Maximum Sum on Even Positions](https://github.com/IvanDyachenko/competitive-programming/blob/master/codeforces/src/main/scala/com/codeforces/contest/round90edu/D.scala)
 ## Prefix sum
   - [x] [C. Good Subarrays](https://github.com/IvanDyachenko/competitive-programming/blob/master/codeforces/src/main/scala/com/codeforces/contest/round93edu/C.scala)
+## Dynamic programming
+  - [x] [C1. Pokémon Army (easy version)](https://github.com/IvanDyachenko/competitive-programming/blob/master/codeforces/src/main/scala/com/codeforces/contest/round672div2/C1.scala)
 
